@@ -157,14 +157,36 @@ python/  ml-fundamentals/  deep-learning/  llm-apps/  rag/  deployment/
 
 <br />
 
-<!-- TODO: ganti "soon" dengan link asli jika sudah tersedia -->
 <sub>
-  <strong>Portfolio:</strong> soon &nbsp;•&nbsp;
-  <strong>Learning Notes:</strong> soon &nbsp;•&nbsp;
-  <strong>100 Days of ML:</strong> soon
+  <strong>Portfolio:</strong> <a href="https://chaerlyn05.github.io">chaerlyn05.github.io</a> &nbsp;•&nbsp;
+  <strong>Learning Notes:</strong> <a href="https://github.com/Chaerlyn05/ai-learning-notes">ai-learning-notes</a> &nbsp;•&nbsp;
+  <strong>100 Days of ML:</strong> <a href="https://github.com/Chaerlyn05/100-days-of-ml">100-days-of-ml</a>
 </sub>
 
 <br />
+<br />
+
+<!-- ========================================================= -->
+<!-- LATEST NOTES                                              -->
+<!-- ========================================================= -->
+<h2>📝 Latest Notes</h2>
+
+</div>
+
+<table align="center">
+  <tr>
+    <td align="left">
+
+<!-- NOTES:START -->
+- [python/001-learning-plan.md](https://github.com/Chaerlyn05/ai-learning-notes/blob/main/python/001-learning-plan.md)
+<!-- NOTES:END -->
+
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+
 <br />
 
 <!-- ========================================================= -->

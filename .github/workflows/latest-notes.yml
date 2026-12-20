@@ -1,0 +1,101 @@
+name: Sync Latest Learning Notes
+
+on:
+  schedule:
+    # Runs daily at 01:00 UTC
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-notes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch latest notes from ai-learning-notes and update README
+        run: |
+          python - <<'EOF'
+          import json
+          import re
+          import urllib.request
+          from pathlib import Path
+
+          REPO = "Chaerlyn05/ai-learning-notes"
+          ALLOWED_TOPICS = {"python", "ml-fundamentals", "deep-learning", "llm", "rag", "deployment"}
+          SKIP_NAMES = {"README.md", "TEMPLATE.md"}
+
+          req = urllib.request.Request(
+              f"https://api.github.com/repos/{REPO}/git/trees/main?recursive=1",
+              headers={
+                  "Accept": "application/vnd.github+json",
+                  "User-Agent": "Chaerlyn05-profile-notes-sync",
+              },
+          )
+          with urllib.request.urlopen(req, timeout=20) as resp:
+              data = json.loads(resp.read().decode("utf-8"))
+
+          notes = []
+          for item in data.get("tree", []):
+              if item.get("type") != "blob":
+                  continue
+              path = item.get("path", "")
+              if not path.endswith(".md"):
+                  continue
+              parts = path.split("/")
+              if len(parts) < 2:
+                  continue
+              if parts[0] not in ALLOWED_TOPICS:
+                  continue
+              if parts[-1] in SKIP_NAMES:
+                  continue
+              notes.append(path)
+
+          notes.sort(reverse=True)
+          latest = notes[:5]
+
+          if latest:
+              lines = [
+                  f"- [{p}](https://github.com/{REPO}/blob/main/{p})"
+                  for p in latest
+              ]
+              body = "\n".join(lines)
+          else:
+              body = f"_Belum ada catatan baru — cek [{REPO}](https://github.com/{REPO})._"
+
+          readme_path = Path("README.md")
+          text = readme_path.read_text(encoding="utf-8")
+          pattern = re.compile(r"<!-- NOTES:START -->.*?<!-- NOTES:END -->", re.DOTALL)
+          replacement = f"<!-- NOTES:START -->\n{body}\n<!-- NOTES:END -->"
+          new_text, count = pattern.subn(replacement, text)
+          if count == 0:
+              raise SystemExit("NOTES markers not found in README.md")
+
+          if new_text != text:
+              readme_path.write_text(new_text, encoding="utf-8")
+              print(f"Updated Latest Notes ({len(latest)} item(s))")
+          else:
+              print(f"Latest Notes already up to date ({len(latest)} item(s))")
+          EOF
+
+      - name: Commit updated README if changed
+        run: |
+          if [ -n "$(git status --porcelain README.md)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md
+            git commit -m "chore: sync latest learning notes in profile README"
+            git push
+          else
+            echo "No changes to commit."
+          fi
