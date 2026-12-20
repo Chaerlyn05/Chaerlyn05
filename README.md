@@ -31,17 +31,21 @@
 
 </div>
 
-```bash
+```text
 $ whoami
-C (Chaerlyn05) — AI Engineering (Newbie) | Learning in public
+C (Chaerlyn05) - AI Engineering Newbie
 
 $ cat about.txt
-Baru mulai melangkah ke dunia AI Engineering dari dasar web dan pemrograman.
-Fokus sekarang: perkuat fondasi, dokumentasikan progres belajar, dan konsisten latihan.
-Status "newbie" justru jadi ruang paling lega buat bertanya, mencoba, dan bertumbuh.
+Baru mulai melangkah ke dunia AI Engineering
+dari dasar web dan pemrograman.
+Fokus sekarang: perkuat fondasi, dokumentasikan
+progres belajar, dan konsisten latihan.
+Newbie bukan kekurangan, tapi ruang paling lega
+untuk bertanya, mencoba, dan bertumbuh.
 
 $ ls learning/
-python/  ml-fundamentals/  deep-learning/  llm-apps/  rag/  deployment/
+python/  ml-fundamentals/  deep-learning/
+llm-apps/  rag/  deployment/
 ```
 
 <div align="center">
