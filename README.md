@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Banner Gradient: #7c3aed -> #06b6d4 -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:06b6d4&height=200&section=header&text=%F0%9D%93%92&fontSize=90&fontColor=e6edf3&fontAlignY=38&animation=fadeIn" alt="Header banner C" />
+<!-- Banner Gradient: #7c3aed -> #06b6d4 (custom path-based SVG) -->
+<img src="assets/banner.svg" width="100%" alt="Header banner C" />
 
 <!-- Typing SVG -->
 <a href="https://github.com/Chaerlyn05">
