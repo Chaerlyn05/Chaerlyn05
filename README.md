@@ -157,6 +157,8 @@ llm-apps/  rag/  deployment/
 | **[crystal-of-atlan](https://github.com/Chaerlyn05/crystal-of-atlan)** | Web app *Crystal of Atlan - Player Hub & Dashboard* dengan backend Express dan penyimpanan JSON (`db.json`). | `React` `Vite` `Express` `JavaScript` |
 | **[UAS-PROWEB-2025](https://github.com/Chaerlyn05/UAS-PROWEB-2025)** | Website statis *Ayhac Cinema* (home, bioskop, news, theater) untuk UAS Pemrograman Web 2025. | `HTML` `CSS` `JavaScript` |
 | **[PROJEK-ALPRO-KEL-12-2025](https://github.com/Chaerlyn05/PROJEK-ALPRO-KEL-12-2025)** | Program CLI antrian & pemesanan makanan cepat saji untuk tugas kelompok Alpro 2025. | `C` |
+| **[trend-tiktok-lyrics](https://github.com/Chaerlyn05/trend-tiktok-lyrics)** | Skrip Python untuk membuat visual lirik TikTok mengambang naik dengan efek salju dan not musik di VS Code. | `Python` |
+| **[Live-Tols-Merge-Comant-Monitor](https://github.com/Chaerlyn05/Live-Tols-Merge-Comant-Monitor)** | Overlay desktop ringan (*Live Chat Monitor*) untuk memantau chat TikTok & YouTube Live di atas game. | `Tauri v2` `Rust` `HTML` `CSS` `JavaScript` |
 | *More coming soon* | Eksplorasi proyek AI Engineering & Machine Learning berikutnya. | `Python` `AI/ML (soon)` |
 
 <br />
