@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Banner Gradient: #7c3aed -> #06b6d4 -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:06b6d4&height=200&section=header&text=C&fontSize=76&fontColor=e6edf3&fontAlignY=38&animation=fadeIn" alt="Header banner C" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:06b6d4&height=200&section=header&text=%F0%9D%93%92&fontSize=90&fontColor=e6edf3&fontAlignY=38&animation=fadeIn" alt="Header banner C" />
 
 <!-- Typing SVG -->
 <a href="https://github.com/Chaerlyn05">
@@ -36,7 +36,7 @@ $ whoami
 C (Chaerlyn05) — AI Engineering (Newbie) | Learning in public
 
 $ cat about.txt
-Baru mulai langkah di dunia AI Engineering dari dasar web dan pemrograman.
+Baru mulai melangkah ke dunia AI Engineering dari dasar web dan pemrograman.
 Fokus sekarang: perkuat fondasi, dokumentasikan progres belajar, dan konsisten latihan.
 Status "newbie" justru jadi ruang paling lega buat bertanya, mencoba, dan bertumbuh.
 
