@@ -59,7 +59,7 @@ llm-apps/  rag/  deployment/
 
 <p><strong>Languages &amp; Tools</strong> — <sub>terdeteksi dari repo yang sudah ada</sub></p>
 <p>
-  <img src="https://skillicons.dev/icons?i=js,html,css,c,py,rust,react,vite,express,tauri,git&theme=dark" alt="JavaScript, HTML, CSS, C, Python, Rust, React, Vite, Express, Tauri, Git" />
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css,c,cpp,py,rust,react,vite,express,tauri,git&theme=dark" alt="JavaScript, TypeScript, HTML, CSS, C, C++, Python, Rust, React, Vite, Express, Tauri, Git" />
 </p>
 <p>
   <img src="https://img.shields.io/badge/Docker-learning-7c3aed?style=flat-square&logo=docker&logoColor=e6edf3&labelColor=0d1117" alt="Docker (learning)" />
