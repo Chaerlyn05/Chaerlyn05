@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="195" viewBox="0 0 440 195" role="img" aria-label="Most Used Languages">
+  <title>Most Used Languages</title>
+  <defs>
+    <clipPath id="bar-clip-dark">
+      <rect x="0" y="0" width="392" height="9" rx="4.5" />
+    </clipPath>
+  </defs>
+  <style>
+    .title { font: 600 16px 'Segoe UI', Ubuntu, Sans-Serif; fill: #06b6d4; }
+    .lang-name { font: 600 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #e6edf3; }
+    .lang-pct { font: 400 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #8b949e; }
+  </style>
+  <rect x="0.5" y="0.5" rx="6" width="439" height="194" fill="#0d1117" stroke="#30363d" />
+  <text x="24" y="34" class="title">Most Used Languages</text>
+  <g transform="translate(24, 54)" clip-path="url(#bar-clip-dark)">
+    <rect x="0" y="0" width="392" height="9" fill="#1f2937" />
+    <rect x="0.00" y="0" width="175.13" height="9" fill="#dea584"><title>Rust: 44.57%</title></rect><rect x="175.13" y="0" width="63.43" height="9" fill="#f1e05a"><title>JavaScript: 16.14%</title></rect><rect x="238.56" y="0" width="52.84" height="9" fill="#3178c6"><title>TypeScript: 13.45%</title></rect><rect x="291.40" y="0" width="45.86" height="9" fill="#663399"><title>CSS: 11.67%</title></rect><rect x="337.26" y="0" width="25.40" height="9" fill="#e34c26"><title>HTML: 6.47%</title></rect><rect x="362.66" y="0" width="19.99" height="9" fill="#f34b7d"><title>C++: 5.09%</title></rect><rect x="382.65" y="0" width="5.00" height="9" fill="#3572A5"><title>Python: 1.27%</title></rect><rect x="387.65" y="0" width="4.35" height="9" fill="#DA5B0B"><title>Jupyter Notebook: 1.11%</title></rect>
+  </g>
+  <g transform="translate(24, 92)"><circle cx="5" cy="-4" r="5" fill="#dea584" /><text x="16" y="0" class="lang-name">Rust <tspan class="lang-pct">44.57%</tspan></text></g><g transform="translate(226, 92)"><circle cx="5" cy="-4" r="5" fill="#f1e05a" /><text x="16" y="0" class="lang-name">JavaScript <tspan class="lang-pct">16.14%</tspan></text></g><g transform="translate(24, 116)"><circle cx="5" cy="-4" r="5" fill="#3178c6" /><text x="16" y="0" class="lang-name">TypeScript <tspan class="lang-pct">13.45%</tspan></text></g><g transform="translate(226, 116)"><circle cx="5" cy="-4" r="5" fill="#663399" /><text x="16" y="0" class="lang-name">CSS <tspan class="lang-pct">11.67%</tspan></text></g><g transform="translate(24, 140)"><circle cx="5" cy="-4" r="5" fill="#e34c26" /><text x="16" y="0" class="lang-name">HTML <tspan class="lang-pct">6.47%</tspan></text></g><g transform="translate(226, 140)"><circle cx="5" cy="-4" r="5" fill="#f34b7d" /><text x="16" y="0" class="lang-name">C++ <tspan class="lang-pct">5.09%</tspan></text></g><g transform="translate(24, 164)"><circle cx="5" cy="-4" r="5" fill="#3572A5" /><text x="16" y="0" class="lang-name">Python <tspan class="lang-pct">1.27%</tspan></text></g><g transform="translate(226, 164)"><circle cx="5" cy="-4" r="5" fill="#DA5B0B" /><text x="16" y="0" class="lang-name">Jupyter <tspan class="lang-pct">1.11%</tspan></text></g>
+</svg>

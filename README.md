@@ -122,23 +122,23 @@ llm-apps/  rag/  deployment/
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Chaerlyn05&show_icons=true&theme=tokyonight&bg_color=0d1117&title_color=06b6d4&icon_color=7c3aed&text_color=e6edf3&border_color=30363d&hide_border=false" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Chaerlyn05&show_icons=true&bg_color=ffffff&title_color=7c3aed&icon_color=06b6d4&text_color=1f2328&border_color=d0d7de&hide_border=false" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=Chaerlyn05&show_icons=true&theme=tokyonight&bg_color=0d1117&title_color=06b6d4&icon_color=7c3aed&text_color=e6edf3&border_color=30363d&hide_border=false" alt="Chaerlyn05 GitHub Stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg" />
+    <img height="175" src="assets/stats-dark.svg" alt="Chaerlyn05 GitHub Stats" />
   </picture>
   &nbsp;
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Chaerlyn05&layout=compact&theme=tokyonight&bg_color=0d1117&title_color=06b6d4&text_color=e6edf3&border_color=30363d&hide_border=false" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Chaerlyn05&layout=compact&bg_color=ffffff&title_color=7c3aed&text_color=1f2328&border_color=d0d7de&hide_border=false" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chaerlyn05&layout=compact&theme=tokyonight&bg_color=0d1117&title_color=06b6d4&text_color=e6edf3&border_color=30363d&hide_border=false" alt="Top Languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/top-langs-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/top-langs-light.svg" />
+    <img height="175" src="assets/top-langs-dark.svg" alt="Most Used Languages" />
   </picture>
 </p>
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Chaerlyn05&theme=tokyonight&background=0D1117&ring=7C3AED&fire=06B6D4&currStreakLabel=06B6D4&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E&stroke=30363D&border=30363D" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Chaerlyn05&background=FFFFFF&ring=7C3AED&fire=06B6D4&currStreakLabel=7C3AED&sideLabels=1F2328&currStreakNum=1F2328&sideNums=1F2328&dates=57606A&stroke=D0D7DE&border=D0D7DE" />
-    <img src="https://streak-stats.demolab.com/?user=Chaerlyn05&theme=tokyonight&background=0D1117&ring=7C3AED&fire=06B6D4&currStreakLabel=06B6D4&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E&stroke=30363D&border=30363D" alt="GitHub Streak" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Chaerlyn05&theme=tokyonight&background=0D1117&ring=7C3AED&fire=06B6D4&currStreakLabel=06B6D4&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E&stroke=30363D&border=30363D&v=20261226" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Chaerlyn05&background=FFFFFF&ring=7C3AED&fire=06B6D4&currStreakLabel=7C3AED&sideLabels=1F2328&currStreakNum=1F2328&sideNums=1F2328&dates=57606A&stroke=D0D7DE&border=D0D7DE&v=20261226" />
+    <img src="https://streak-stats.demolab.com/?user=Chaerlyn05&theme=tokyonight&background=0D1117&ring=7C3AED&fire=06B6D4&currStreakLabel=06B6D4&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E&stroke=30363D&border=30363D&v=20261226" alt="GitHub Streak" />
   </picture>
 </p>
 
