@@ -109,8 +109,8 @@ llm-apps/  rag/  deployment/
 - [ ] **RAG** — embeddings, vector store, dan retrieval pipeline
 - [ ] **Deployment** — packaging dengan Docker & serving sederhana
 
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
 
 <div align="center">
@@ -187,8 +187,8 @@ llm-apps/  rag/  deployment/
 - [python/001-learning-plan.md](https://github.com/Chaerlyn05/ai-learning-notes/blob/main/python/001-learning-plan.md)
 <!-- NOTES:END -->
 
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
 
 <div align="center">
