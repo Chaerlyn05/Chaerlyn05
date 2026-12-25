@@ -179,7 +179,7 @@ llm-apps/  rag/  deployment/
 <tr>
 <td width="50%" valign="top" align="center">
   <a href="https://github.com/Chaerlyn05/glen-dongo">
-    <img src="https://raw.githubusercontent.com/Chaerlyn05/glen-dongo/main/docs/screenshots/main-combo.png" width="100%" alt="Glen Dongo screenshot" />
+    <img src="https://raw.githubusercontent.com/Chaerlyn05/glen-dongo/main/docs/screenshots/main-combo.png" height="205" alt="Glen Dongo screenshot" />
   </a>
   <br />
   <strong><a href="https://github.com/Chaerlyn05/glen-dongo">glen-dongo</a></strong><br />
@@ -188,7 +188,7 @@ llm-apps/  rag/  deployment/
 </td>
 <td width="50%" valign="top" align="center">
   <a href="https://github.com/Chaerlyn05/Live-Tols-Merge-Comant-Monitor">
-    <img src="https://raw.githubusercontent.com/Chaerlyn05/Live-Tols-Merge-Comant-Monitor/main/docs/screenshots/overview.png" width="100%" alt="Live Chat Monitor screenshot" />
+    <img src="https://raw.githubusercontent.com/Chaerlyn05/Live-Tols-Merge-Comant-Monitor/main/docs/screenshots/overview.png" height="205" alt="Live Chat Monitor screenshot" />
   </a>
   <br />
   <strong><a href="https://github.com/Chaerlyn05/Live-Tols-Merge-Comant-Monitor">Live-Tols-Merge-Comant-Monitor</a></strong><br />
@@ -199,7 +199,7 @@ llm-apps/  rag/  deployment/
 <tr>
 <td width="50%" valign="top" align="center">
   <a href="https://github.com/Chaerlyn05/crystal-of-atlan">
-    <img src="assets/thumb-crystal-of-atlan.svg" width="100%" alt="Crystal of Atlan - Player Hub & Dashboard" />
+    <img src="assets/thumb-crystal-of-atlan.svg" height="205" alt="Crystal of Atlan - Player Hub & Dashboard" />
   </a>
   <br />
   <strong><a href="https://github.com/Chaerlyn05/crystal-of-atlan">crystal-of-atlan</a></strong><br />
@@ -208,7 +208,7 @@ llm-apps/  rag/  deployment/
 </td>
 <td width="50%" valign="top" align="center">
   <a href="https://github.com/Chaerlyn05/trend-tiktok-lyrics">
-    <img src="assets/thumb-tiktok-lyrics.svg" width="100%" alt="trend-tiktok-lyrics" />
+    <img src="assets/thumb-tiktok-lyrics.svg" height="205" alt="trend-tiktok-lyrics" />
   </a>
   <br />
   <strong><a href="https://github.com/Chaerlyn05/trend-tiktok-lyrics">trend-tiktok-lyrics</a></strong><br />
