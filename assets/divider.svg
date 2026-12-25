@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 18" width="1000" height="18" preserveAspectRatio="xMidYMid meet" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="div-left" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6b0f1a" stop-opacity="0" />
+      <stop offset="55%" stop-color="#dc143c" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#d4af37" stop-opacity="0.95" />
+    </linearGradient>
+    <linearGradient id="div-right" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d4af37" stop-opacity="0.95" />
+      <stop offset="45%" stop-color="#dc143c" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#6b0f1a" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <line x1="60" y1="9" x2="484" y2="9" stroke="url(#div-left)" stroke-width="1.2" />
+  <line x1="516" y1="9" x2="940" y2="9" stroke="url(#div-right)" stroke-width="1.2" />
+  <polygon points="500,2 507,9 500,16 493,9" fill="none" stroke="#d4af37" stroke-width="1.2" />
+  <polygon points="500,5 504,9 500,13 496,9" fill="#ff2a55" />
+  <circle cx="480" cy="9" r="1.6" fill="#d4af37" />
+  <circle cx="520" cy="9" r="1.6" fill="#d4af37" />
+</svg>

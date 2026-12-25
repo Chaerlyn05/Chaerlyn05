@@ -40,7 +40,7 @@ query($login: String!) {
     pullRequests {
       totalCount
     }
-    issues {
+    followers {
       totalCount
     }
     contributionsCollection {
@@ -127,10 +127,9 @@ def fetch_user_data() -> dict:
 def compute_stats(user: dict) -> tuple[dict, list[tuple[str, float, str]]]:
     repos = user["repositories"]["nodes"]
     public_repos = user["repositories"]["totalCount"]
-    stars = sum(r.get("stargazerCount", 0) for r in repos)
     commits = user["contributionsCollection"]["totalCommitContributions"]
     prs = user["pullRequests"]["totalCount"]
-    issues = user["issues"]["totalCount"]
+    followers = user.get("followers", {}).get("totalCount", 0)
     contrib_year = user["contributionsCollection"]["contributionCalendar"]["totalContributions"]
 
     lang_bytes: dict[str, int] = {}
@@ -157,14 +156,15 @@ def compute_stats(user: dict) -> tuple[dict, list[tuple[str, float, str]]]:
         )
         for name, size in ranked[:8]
     ]
+    top_lang_name = top_langs[0][0] if top_langs else "-"
 
     summary = {
         "title": f"{USERNAME}'s GitHub Stats",
-        "stars": stars,
+        "repos": public_repos,
         "commits": commits,
         "prs": prs,
-        "issues": issues,
-        "repos": public_repos,
+        "followers": followers,
+        "top_lang": top_lang_name,
         "contrib_year": contrib_year,
     }
     return summary, top_langs
@@ -173,11 +173,11 @@ def compute_stats(user: dict) -> tuple[dict, list[tuple[str, float, str]]]:
 def render_stats_svg(summary: dict, theme_name: str) -> str:
     t = THEMES[theme_name]
     rows = [
-        ("Total Stars Earned:", summary["stars"], "M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25z"),
+        ("Public Repositories:", summary["repos"], "M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 110-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 01-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1V9h-8c-.356 0-.694.074-1 .208V2.5a1 1 0 011-1h8z"),
         ("Total Commits (last year):", summary["commits"], "M1.643 3.143L.427 1.927A.25.25 0 000 2.104V5.75c0 .138.112.25.25.25h3.646a.25.25 0 00.177-.427L2.715 4.215a6.5 6.5 0 11-1.18 4.458.75.75 0 10-1.493.154 8.001 8.001 0 101.6-5.684zM7.75 4a.75.75 0 01.75.75v2.992l2.028.812a.75.75 0 01-.557 1.392l-2.5-1A.75.75 0 017 8.25v-3.5A.75.75 0 017.75 4z"),
         ("Total PRs:", summary["prs"], "M7.177 3.073L9.573.677A.25.25 0 0110 .854v4.792a.25.25 0 01-.427.177L7.177 3.427a.25.25 0 010-.354zM3.75 2.5a.75.75 0 100 1.5.75.75 0 000-1.5zm-2.25.75a2.25 2.25 0 113 2.122v5.256a2.251 2.251 0 11-1.5 0V5.372A2.25 2.25 0 011.5 3.25zM11 2.5h-1V4h1a1 1 0 011 1v5.628a2.251 2.251 0 101.5 0V5A2.5 2.5 0 0011 2.5zm1 10.25a.75.75 0 111.5 0 .75.75 0 01-1.5 0zM3.75 12a.75.75 0 100 1.5.75.75 0 000-1.5z"),
-        ("Total Issues:", summary["issues"], "M8 1.5a6.5 6.5 0 100 13 6.5 6.5 0 000-13zM0 8a8 8 0 1116 0A8 8 0 010 8zm9 3a1 1 0 11-2 0 1 1 0 012 0zm-.25-6.25a.75.75 0 00-1.5 0v3.5a.75.75 0 001.5 0v-3.5z"),
-        ("Public Repositories:", summary["repos"], "M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 110-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 01-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1V9h-8c-.356 0-.694.074-1 .208V2.5a1 1 0 011-1h8z"),
+        ("Followers:", summary["followers"], "M2 5.5a3.5 3.5 0 115.898 2.549 5.507 5.507 0 013.034 4.084.75.75 0 11-1.482.235 4.001 4.001 0 00-7.9 0 .75.75 0 01-1.482-.236A5.507 5.507 0 013.102 8.05 3.49 3.49 0 012 5.5zM11 4a.75.75 0 100 1.5 1.5 1.5 0 01.666 2.844.75.75 0 00-.416.672v.352a.75.75 0 00.574.73c1.2.289 2.162 1.2 2.522 2.372a.75.75 0 101.434-.44 5.01 5.01 0 00-2.56-3.012A3 3 0 0011 4z"),
+        ("Top Language:", summary["top_lang"], "M4.72 3.22a.75.75 0 011.06 1.06L2.06 8l3.72 3.72a.75.75 0 11-1.06 1.06L.47 8.53a.75.75 0 010-1.06l4.25-4.25zm6.56 0a.75.75 0 10-1.06 1.06L13.94 8l-3.72 3.72a.75.75 0 101.06 1.06l4.25-4.25a.75.75 0 000-1.06l-4.25-4.25z"),
     ]
 
     row_svg = []

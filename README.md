@@ -26,6 +26,8 @@
 <br />
 <br />
 
+<img src="assets/divider.svg" width="100%" alt="" />
+
 <!-- ========================================================= -->
 <!-- ABOUT ME                                                  -->
 <!-- ========================================================= -->
@@ -54,17 +56,31 @@ llm-apps/  rag/  deployment/
 
 <br />
 
+<img src="assets/divider.svg" width="100%" alt="" />
+
 <!-- ========================================================= -->
-<!-- TECH STACK                                                -->
+<!-- TECH STACK (unified Blood Moon crimson / wine badges)     -->
 <!-- ========================================================= -->
 <h2>⚔️ Tech Stack</h2>
 
 <p><strong>Languages &amp; Tools</strong> — <sub>terdeteksi dari repo yang sudah ada</sub></p>
 <p>
-  <img src="https://skillicons.dev/icons?i=js,ts,html,css,c,cpp,py,rust,react,vite,express,tauri,git&theme=dark" alt="JavaScript, TypeScript, HTML, CSS, C, C++, Python, Rust, React, Vite, Express, Tauri, Git" />
+  <img src="https://img.shields.io/badge/JavaScript-6b0f1a?style=flat-square&logo=javascript&logoColor=f8ecee&labelColor=0a0608" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-6b0f1a?style=flat-square&logo=typescript&logoColor=f8ecee&labelColor=0a0608" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/HTML5-6b0f1a?style=flat-square&logo=html5&logoColor=f8ecee&labelColor=0a0608" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-6b0f1a?style=flat-square&logo=css&logoColor=f8ecee&labelColor=0a0608" alt="CSS3" />
+  <img src="https://img.shields.io/badge/C-6b0f1a?style=flat-square&logo=c&logoColor=f8ecee&labelColor=0a0608" alt="C" />
+  <img src="https://img.shields.io/badge/C++-6b0f1a?style=flat-square&logo=cplusplus&logoColor=f8ecee&labelColor=0a0608" alt="C++" />
+  <img src="https://img.shields.io/badge/Python-6b0f1a?style=flat-square&logo=python&logoColor=f8ecee&labelColor=0a0608" alt="Python" />
+  <img src="https://img.shields.io/badge/Rust-6b0f1a?style=flat-square&logo=rust&logoColor=f8ecee&labelColor=0a0608" alt="Rust" />
 </p>
 <p>
-  <img src="https://img.shields.io/badge/Docker-learning-881337?style=flat-square&logo=docker&logoColor=f8ecee&labelColor=0a0608" alt="Docker (learning)" />
+  <img src="https://img.shields.io/badge/React-881337?style=flat-square&logo=react&logoColor=f8ecee&labelColor=0a0608" alt="React" />
+  <img src="https://img.shields.io/badge/Vite-881337?style=flat-square&logo=vite&logoColor=f8ecee&labelColor=0a0608" alt="Vite" />
+  <img src="https://img.shields.io/badge/Express-881337?style=flat-square&logo=express&logoColor=f8ecee&labelColor=0a0608" alt="Express" />
+  <img src="https://img.shields.io/badge/Tauri%20v2-881337?style=flat-square&logo=tauri&logoColor=f8ecee&labelColor=0a0608" alt="Tauri v2" />
+  <img src="https://img.shields.io/badge/Git-881337?style=flat-square&logo=git&logoColor=f8ecee&labelColor=0a0608" alt="Git" />
+  <img src="https://img.shields.io/badge/Docker-learning-3d0a18?style=flat-square&logo=docker&logoColor=f3d279&labelColor=0a0608" alt="Docker (learning)" />
 </p>
 
 <br />
@@ -81,12 +97,14 @@ llm-apps/  rag/  deployment/
 
 <p><strong>Data</strong> — <sub>starter stack (learning)</sub></p>
 <p>
-  <img src="https://img.shields.io/badge/Jupyter-learning-881337?style=flat-square&logo=jupyter&logoColor=f8ecee&labelColor=0a0608" alt="Jupyter (learning)" />
-  <img src="https://img.shields.io/badge/Pandas-learning-881337?style=flat-square&logo=pandas&logoColor=f8ecee&labelColor=0a0608" alt="Pandas (learning)" />
-  <img src="https://img.shields.io/badge/NumPy-learning-881337?style=flat-square&logo=numpy&logoColor=f8ecee&labelColor=0a0608" alt="NumPy (learning)" />
+  <img src="https://img.shields.io/badge/Jupyter-learning-3d0a18?style=flat-square&logo=jupyter&logoColor=f3d279&labelColor=0a0608" alt="Jupyter (learning)" />
+  <img src="https://img.shields.io/badge/Pandas-learning-3d0a18?style=flat-square&logo=pandas&logoColor=f3d279&labelColor=0a0608" alt="Pandas (learning)" />
+  <img src="https://img.shields.io/badge/NumPy-learning-3d0a18?style=flat-square&logo=numpy&logoColor=f3d279&labelColor=0a0608" alt="NumPy (learning)" />
 </p>
 
 <br />
+
+<img src="assets/divider.svg" width="100%" alt="" />
 
 <!-- ========================================================= -->
 <!-- CURRENTLY LEARNING / ROADMAP                              -->
@@ -98,8 +116,8 @@ llm-apps/  rag/  deployment/
 </div>
 
 <table align="center">
-  <tr>
-    <td align="left">
+<tr>
+<td align="left">
 
 <!-- TODO: centang item roadmap setelah ada repo bukti -->
 - [ ] **Python basics** — sintaks, struktur data, dan scripting dasar
@@ -116,6 +134,8 @@ llm-apps/  rag/  deployment/
 <div align="center">
 
 <br />
+
+<img src="assets/divider.svg" width="100%" alt="" />
 
 <!-- ========================================================= -->
 <!-- GITHUB STATS                                              -->
@@ -146,31 +166,69 @@ llm-apps/  rag/  deployment/
 
 <br />
 
+<img src="assets/divider.svg" width="100%" alt="" />
+
 <!-- ========================================================= -->
-<!-- FEATURED PROJECTS                                         -->
+<!-- FEATURED PROJECTS (2x2 visual showcase)                   -->
 <!-- ========================================================= -->
 <h2>🗡️ Featured Projects</h2>
 
 <!-- TODO: tambah atau perbarui Featured Projects saat proyek AI/ML sudah siap -->
 
-| Project | Description | Tech |
-| :--- | :--- | :--- |
-| **[crystal-of-atlan](https://github.com/Chaerlyn05/crystal-of-atlan)** | Web app *Crystal of Atlan - Player Hub & Dashboard* dengan backend Express dan penyimpanan JSON (`db.json`). | `React` `Vite` `Express` `JavaScript` |
-| **[trend-tiktok-lyrics](https://github.com/Chaerlyn05/trend-tiktok-lyrics)** | Skrip Python untuk membuat visual lirik TikTok mengambang naik dengan efek salju dan not musik di VS Code. | `Python` |
-| **[Live-Tols-Merge-Comant-Monitor](https://github.com/Chaerlyn05/Live-Tols-Merge-Comant-Monitor)** | Overlay desktop ringan (*Live Chat Monitor*) untuk memantau chat TikTok & YouTube Live di atas game. | `Tauri v2` `Rust` `HTML` `CSS` `JavaScript` |
-| **[glen-dongo](https://github.com/Chaerlyn05/glen-dongo)** | Desktop companion interaktif ala Bongo Cat untuk live streaming Windows dengan DirectShow Virtual Camera native (100% offline). | `Tauri v2` `Rust` `TypeScript` `C++` |
-| *More coming soon* | Eksplorasi proyek AI Engineering & Machine Learning berikutnya. | `Python` `AI/ML (soon)` |
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
+  <a href="https://github.com/Chaerlyn05/glen-dongo">
+    <img src="https://raw.githubusercontent.com/Chaerlyn05/glen-dongo/main/docs/screenshots/main-combo.png" width="100%" alt="Glen Dongo screenshot" />
+  </a>
+  <br />
+  <strong><a href="https://github.com/Chaerlyn05/glen-dongo">glen-dongo</a></strong><br />
+  <sub>Desktop companion ala Bongo Cat untuk live streaming Windows dengan DirectShow Virtual Camera native (100% offline).</sub><br />
+  <code>Tauri v2</code> <code>Rust</code> <code>TypeScript</code> <code>C++</code>
+</td>
+<td width="50%" valign="top" align="center">
+  <a href="https://github.com/Chaerlyn05/Live-Tols-Merge-Comant-Monitor">
+    <img src="https://raw.githubusercontent.com/Chaerlyn05/Live-Tols-Merge-Comant-Monitor/main/docs/screenshots/overview.png" width="100%" alt="Live Chat Monitor screenshot" />
+  </a>
+  <br />
+  <strong><a href="https://github.com/Chaerlyn05/Live-Tols-Merge-Comant-Monitor">Live-Tols-Merge-Comant-Monitor</a></strong><br />
+  <sub>Overlay desktop ringan (<em>Live Chat Monitor</em>) untuk memantau chat TikTok &amp; YouTube Live di atas game.</sub><br />
+  <code>Tauri v2</code> <code>Rust</code> <code>HTML</code> <code>CSS</code> <code>JavaScript</code>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+  <a href="https://github.com/Chaerlyn05/crystal-of-atlan">
+    <img src="assets/thumb-crystal-of-atlan.svg" width="100%" alt="Crystal of Atlan - Player Hub & Dashboard" />
+  </a>
+  <br />
+  <strong><a href="https://github.com/Chaerlyn05/crystal-of-atlan">crystal-of-atlan</a></strong><br />
+  <sub>Web app <em>Crystal of Atlan - Player Hub &amp; Dashboard</em> dengan backend Express dan penyimpanan JSON (<code>db.json</code>).</sub><br />
+  <code>React</code> <code>Vite</code> <code>Express</code> <code>JavaScript</code>
+</td>
+<td width="50%" valign="top" align="center">
+  <a href="https://github.com/Chaerlyn05/trend-tiktok-lyrics">
+    <img src="assets/thumb-tiktok-lyrics.svg" width="100%" alt="trend-tiktok-lyrics" />
+  </a>
+  <br />
+  <strong><a href="https://github.com/Chaerlyn05/trend-tiktok-lyrics">trend-tiktok-lyrics</a></strong><br />
+  <sub>Skrip Python untuk membuat visual lirik TikTok mengambang naik dengan efek salju dan not musik di VS Code.</sub><br />
+  <code>Python</code>
+</td>
+</tr>
+</table>
 
-<br />
+<p><sub><em>More AI Engineering &amp; ML projects coming soon.</em></sub></p>
 
-<sub>
+<p>
   <strong>Portfolio:</strong> <a href="https://chaerlyn05.github.io">chaerlyn05.github.io</a> &nbsp;•&nbsp;
   <strong>Learning Notes:</strong> <a href="https://github.com/Chaerlyn05/ai-learning-notes">ai-learning-notes</a> &nbsp;•&nbsp;
   <strong>100 Days of ML:</strong> <a href="https://github.com/Chaerlyn05/100-days-of-ml">100-days-of-ml</a>
-</sub>
+</p>
 
 <br />
-<br />
+
+<img src="assets/divider.svg" width="100%" alt="" />
 
 <!-- ========================================================= -->
 <!-- LATEST NOTES                                              -->
@@ -180,8 +238,8 @@ llm-apps/  rag/  deployment/
 </div>
 
 <table align="center">
-  <tr>
-    <td align="left">
+<tr>
+<td align="left">
 
 <!-- NOTES:START -->
 - [python/001-learning-plan.md](https://github.com/Chaerlyn05/ai-learning-notes/blob/main/python/001-learning-plan.md)
@@ -194,6 +252,8 @@ llm-apps/  rag/  deployment/
 <div align="center">
 
 <br />
+
+<img src="assets/divider.svg" width="100%" alt="" />
 
 <!-- ========================================================= -->
 <!-- CONTRIBUTION SNAKE                                        -->

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Crystal of Atlan - Player Hub & Dashboard">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14070c" />
+      <stop offset="55%" stop-color="#0d0609" />
+      <stop offset="100%" stop-color="#2a0a14" />
+    </linearGradient>
+    <radialGradient id="glow" cx="82%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#e11d48" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#e11d48" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d4af37" />
+      <stop offset="60%" stop-color="#e11d48" />
+      <stop offset="100%" stop-color="#e11d48" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="14" fill="url(#bg)" />
+  <rect width="640" height="360" rx="14" fill="url(#glow)" />
+  <rect x="1" y="1" width="638" height="358" rx="13" fill="none" stroke="#4a1525" stroke-width="2" />
+  <g stroke="#d4af37" stroke-width="2" fill="none" opacity="0.85">
+    <path d="M16 40 L16 16 L40 16" />
+    <path d="M600 16 L624 16 L624 40" />
+    <path d="M16 320 L16 344 L40 344" />
+    <path d="M600 344 L624 344 L624 320" />
+  </g>
+  <rect x="44" y="46" width="96" height="26" rx="13" fill="#2b0b15" stroke="#d4af37" stroke-opacity="0.55" />
+  <text x="92" y="63" text-anchor="middle" fill="#f3d279" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.6">WEB APP</text>
+  <text x="44" y="156" fill="#f8ecee" font-family="Georgia, serif" font-size="40" font-weight="700" letter-spacing="1">Crystal of Atlan</text>
+  <rect x="44" y="176" width="280" height="2" fill="url(#line)" />
+  <text x="44" y="212" fill="#fb7185" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="16" font-weight="600">Player Hub &amp; Dashboard</text>
+  <text x="44" y="246" fill="#b8969e" font-family="system-ui, sans-serif" font-size="14">React 19 · Vite · Express API · db.json</text>
+  <text x="44" y="308" fill="#8f6d76" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="1">GITHUB.COM/CHAERLYN05/CRYSTAL-OF-ATLAN</text>
+  <!-- Abstract crystal emblem -->
+  <g transform="translate(532, 178)" opacity="0.9">
+    <polygon points="0,-64 38,-14 0,68 -38,-14" fill="none" stroke="#fb7185" stroke-width="2" />
+    <polygon points="0,-46 24,-10 0,46 -24,-10" fill="#e11d48" fill-opacity="0.24" stroke="#d4af37" stroke-width="1.4" />
+    <line x1="0" y1="-64" x2="0" y2="68" stroke="#f8ecee" stroke-opacity="0.35" stroke-width="1" />
+  </g>
+</svg>
