@@ -55,26 +55,28 @@ query($login: String!) {
 
 THEMES = {
     "dark": {
-        "bg": "#0d1117",
-        "border": "#30363d",
-        "title": "#06b6d4",
-        "icon": "#7c3aed",
-        "text": "#e6edf3",
-        "muted": "#8b949e",
-        "track": "#1f2937",
-        "ring_a": "#7c3aed",
-        "ring_b": "#06b6d4",
+        "bg": "#0a0608",
+        "border": "#4a1525",
+        "title": "#fb7185",
+        "icon": "#e11d48",
+        "text": "#f8ecee",
+        "muted": "#b8969e",
+        "track": "#261018",
+        "ring_a": "#6b0f1a",
+        "ring_b": "#ff2a55",
+        "corner": "#d4af37",
     },
     "light": {
-        "bg": "#ffffff",
-        "border": "#d0d7de",
-        "title": "#7c3aed",
-        "icon": "#06b6d4",
-        "text": "#1f2328",
-        "muted": "#57606a",
-        "track": "#eaeef2",
-        "ring_a": "#7c3aed",
-        "ring_b": "#06b6d4",
+        "bg": "#fff8f8",
+        "border": "#e8c4cc",
+        "title": "#be123c",
+        "icon": "#881337",
+        "text": "#261018",
+        "muted": "#6e4752",
+        "track": "#f5dfe4",
+        "ring_a": "#881337",
+        "ring_b": "#e11d48",
+        "corner": "#b89122",
     },
 }
 
@@ -210,6 +212,12 @@ def render_stats_svg(summary: dict, theme_name: str) -> str:
     .ring-sub {{ font: 500 10.5px 'Segoe UI', Ubuntu, Sans-Serif; fill: {t['muted']}; }}
   </style>
   <rect x="0.5" y="0.5" rx="6" width="439" height="194" fill="{t['bg']}" stroke="{t['border']}" />
+  <g stroke="{t['corner']}" stroke-width="1.5" fill="none" opacity="0.85">
+    <path d="M1 15 L1 1 L15 1" />
+    <path d="M425 1 L439 1 L439 15" />
+    <path d="M1 180 L1 194 L15 194" />
+    <path d="M425 194 L439 194 L439 180" />
+  </g>
   <text x="24" y="34" class="title">{html.escape(summary['title'])}</text>
   {''.join(row_svg)}
   <g transform="translate(362, 108)">
@@ -268,6 +276,12 @@ def render_langs_svg(top_langs: list[tuple[str, float, str]], theme_name: str) -
     .lang-pct {{ font: 400 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: {t['muted']}; }}
   </style>
   <rect x="0.5" y="0.5" rx="6" width="439" height="194" fill="{t['bg']}" stroke="{t['border']}" />
+  <g stroke="{t['corner']}" stroke-width="1.5" fill="none" opacity="0.85">
+    <path d="M1 15 L1 1 L15 1" />
+    <path d="M425 1 L439 1 L439 15" />
+    <path d="M1 180 L1 194 L15 194" />
+    <path d="M425 194 L439 194 L439 180" />
+  </g>
   <text x="24" y="34" class="title">Most Used Languages</text>
   <g transform="translate(24, 54)" clip-path="url(#bar-clip-{theme_name})">
     <rect x="0" y="0" width="{bar_w}" height="9" fill="{t['track']}" />

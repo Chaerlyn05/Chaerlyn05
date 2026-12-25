@@ -1,24 +1,26 @@
 <div align="center">
 
-<!-- Banner Gradient: #7c3aed -> #06b6d4 (custom path-based SVG) -->
-<img src="assets/banner.svg" width="100%" alt="Header banner C" />
+<!-- Blood Moon Manhwa/Donghua Banner (embedded artwork + Great Vibes path "C") -->
+<img src="assets/banner.svg" width="100%" alt="Header banner C - Blood Moon" />
 
-<!-- Typing SVG -->
+<br />
+
+<!-- Typing SVG (Blood Moon Crimson) -->
 <a href="https://github.com/Chaerlyn05">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=1200&color=06B6D4&center=true&vCenter=true&width=600&height=45&lines=AI+Engineering+Enthusiast;Learning+in+public%2C+one+commit+at+a+time;Open+to+learn+%26+collaborate" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1200&color=FF2A55&center=true&vCenter=true&width=640&height=45&lines=AI+Engineering+Enthusiast;Learning+in+public%2C+one+commit+at+a+time;Open+to+learn+%26+collaborate" alt="Typing SVG" />
 </a>
 
 <br />
 
-<!-- Profile Badges (tanpa badge kontak kosong) -->
-<img src="https://komarev.com/ghpvc/?username=Chaerlyn05&style=flat-square&color=7c3aed&labelColor=0d1117&label=PROFILE+VIEWS" alt="Profile views" />
+<!-- Profile Badges (Blood Crimson & Deep Wine, tanpa badge kontak kosong) -->
+<img src="https://komarev.com/ghpvc/?username=Chaerlyn05&style=flat-square&color=dc143c&labelColor=0a0608&label=PROFILE+VIEWS" alt="Profile views" />
 &nbsp;
 <a href="https://github.com/Chaerlyn05?tab=followers">
-  <img src="https://img.shields.io/github/followers/Chaerlyn05?style=flat-square&logo=github&logoColor=e6edf3&color=06b6d4&labelColor=0d1117&label=FOLLOWERS" alt="GitHub followers" />
+  <img src="https://img.shields.io/github/followers/Chaerlyn05?style=flat-square&logo=github&logoColor=f8ecee&color=881337&labelColor=0a0608&label=FOLLOWERS" alt="GitHub followers" />
 </a>
 &nbsp;
 <a href="https://github.com/Chaerlyn05">
-  <img src="https://img.shields.io/badge/GitHub-Chaerlyn05-7c3aed?style=flat-square&logo=github&logoColor=e6edf3&labelColor=0d1117" alt="GitHub Chaerlyn05" />
+  <img src="https://img.shields.io/badge/GitHub-Chaerlyn05-dc143c?style=flat-square&logo=github&logoColor=f8ecee&labelColor=0a0608" alt="GitHub Chaerlyn05" />
 </a>
 
 <br />
@@ -27,7 +29,7 @@
 <!-- ========================================================= -->
 <!-- ABOUT ME                                                  -->
 <!-- ========================================================= -->
-<h2>💻 About Me</h2>
+<h2>🩸 About Me</h2>
 
 </div>
 
@@ -55,33 +57,33 @@ llm-apps/  rag/  deployment/
 <!-- ========================================================= -->
 <!-- TECH STACK                                                -->
 <!-- ========================================================= -->
-<h2>🛠️ Tech Stack</h2>
+<h2>⚔️ Tech Stack</h2>
 
 <p><strong>Languages &amp; Tools</strong> — <sub>terdeteksi dari repo yang sudah ada</sub></p>
 <p>
   <img src="https://skillicons.dev/icons?i=js,ts,html,css,c,cpp,py,rust,react,vite,express,tauri,git&theme=dark" alt="JavaScript, TypeScript, HTML, CSS, C, C++, Python, Rust, React, Vite, Express, Tauri, Git" />
 </p>
 <p>
-  <img src="https://img.shields.io/badge/Docker-learning-7c3aed?style=flat-square&logo=docker&logoColor=e6edf3&labelColor=0d1117" alt="Docker (learning)" />
+  <img src="https://img.shields.io/badge/Docker-learning-881337?style=flat-square&logo=docker&logoColor=f8ecee&labelColor=0a0608" alt="Docker (learning)" />
 </p>
 
 <br />
 
 <p><strong>AI / ML</strong> — <sub>starter stack (learning)</sub></p>
 <p>
-  <img src="https://img.shields.io/badge/PyTorch-learning-06b6d4?style=flat-square&logo=pytorch&logoColor=e6edf3&labelColor=0d1117" alt="PyTorch (learning)" />
-  <img src="https://img.shields.io/badge/scikit--learn-learning-06b6d4?style=flat-square&logo=scikitlearn&logoColor=e6edf3&labelColor=0d1117" alt="scikit-learn (learning)" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-learning-06b6d4?style=flat-square&logo=huggingface&logoColor=e6edf3&labelColor=0d1117" alt="Hugging Face (learning)" />
-  <img src="https://img.shields.io/badge/LangChain-learning-06b6d4?style=flat-square&logo=langchain&logoColor=e6edf3&labelColor=0d1117" alt="LangChain (learning)" />
+  <img src="https://img.shields.io/badge/PyTorch-learning-dc143c?style=flat-square&logo=pytorch&logoColor=f8ecee&labelColor=0a0608" alt="PyTorch (learning)" />
+  <img src="https://img.shields.io/badge/scikit--learn-learning-dc143c?style=flat-square&logo=scikitlearn&logoColor=f8ecee&labelColor=0a0608" alt="scikit-learn (learning)" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-learning-dc143c?style=flat-square&logo=huggingface&logoColor=f8ecee&labelColor=0a0608" alt="Hugging Face (learning)" />
+  <img src="https://img.shields.io/badge/LangChain-learning-dc143c?style=flat-square&logo=langchain&logoColor=f8ecee&labelColor=0a0608" alt="LangChain (learning)" />
 </p>
 
 <br />
 
 <p><strong>Data</strong> — <sub>starter stack (learning)</sub></p>
 <p>
-  <img src="https://img.shields.io/badge/Jupyter-learning-7c3aed?style=flat-square&logo=jupyter&logoColor=e6edf3&labelColor=0d1117" alt="Jupyter (learning)" />
-  <img src="https://img.shields.io/badge/Pandas-learning-7c3aed?style=flat-square&logo=pandas&logoColor=e6edf3&labelColor=0d1117" alt="Pandas (learning)" />
-  <img src="https://img.shields.io/badge/NumPy-learning-7c3aed?style=flat-square&logo=numpy&logoColor=e6edf3&labelColor=0d1117" alt="NumPy (learning)" />
+  <img src="https://img.shields.io/badge/Jupyter-learning-881337?style=flat-square&logo=jupyter&logoColor=f8ecee&labelColor=0a0608" alt="Jupyter (learning)" />
+  <img src="https://img.shields.io/badge/Pandas-learning-881337?style=flat-square&logo=pandas&logoColor=f8ecee&labelColor=0a0608" alt="Pandas (learning)" />
+  <img src="https://img.shields.io/badge/NumPy-learning-881337?style=flat-square&logo=numpy&logoColor=f8ecee&labelColor=0a0608" alt="NumPy (learning)" />
 </p>
 
 <br />
@@ -89,7 +91,7 @@ llm-apps/  rag/  deployment/
 <!-- ========================================================= -->
 <!-- CURRENTLY LEARNING / ROADMAP                              -->
 <!-- ========================================================= -->
-<h2>🗺️ Currently Learning / Roadmap</h2>
+<h2>📜 Currently Learning / Roadmap</h2>
 
 <sub>Checklist hanya dicentang saat sudah terbukti di isi repo.</sub>
 
@@ -118,7 +120,7 @@ llm-apps/  rag/  deployment/
 <!-- ========================================================= -->
 <!-- GITHUB STATS                                              -->
 <!-- ========================================================= -->
-<h2>📊 GitHub Stats</h2>
+<h2>🌑 GitHub Stats</h2>
 
 <p>
   <picture>
@@ -136,9 +138,9 @@ llm-apps/  rag/  deployment/
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Chaerlyn05&theme=tokyonight&background=0D1117&ring=7C3AED&fire=06B6D4&currStreakLabel=06B6D4&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E&stroke=30363D&border=30363D&v=20261226" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Chaerlyn05&background=FFFFFF&ring=7C3AED&fire=06B6D4&currStreakLabel=7C3AED&sideLabels=1F2328&currStreakNum=1F2328&sideNums=1F2328&dates=57606A&stroke=D0D7DE&border=D0D7DE&v=20261226" />
-    <img src="https://streak-stats.demolab.com/?user=Chaerlyn05&theme=tokyonight&background=0D1117&ring=7C3AED&fire=06B6D4&currStreakLabel=06B6D4&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E&stroke=30363D&border=30363D&v=20261226" alt="GitHub Streak" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Chaerlyn05&background=0A0608&ring=E11D48&fire=FF2A55&currStreakLabel=FB7185&sideLabels=F8ECEE&currStreakNum=F8ECEE&sideNums=F8ECEE&dates=B8969E&stroke=4A1525&border=4A1525&v=20261226-blood" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Chaerlyn05&background=FFF8F8&ring=BE123C&fire=E11D48&currStreakLabel=BE123C&sideLabels=261018&currStreakNum=261018&sideNums=261018&dates=6E4752&stroke=E8C4CC&border=E8C4CC&v=20261226-blood" />
+    <img src="https://streak-stats.demolab.com/?user=Chaerlyn05&background=0A0608&ring=E11D48&fire=FF2A55&currStreakLabel=FB7185&sideLabels=F8ECEE&currStreakNum=F8ECEE&sideNums=F8ECEE&dates=B8969E&stroke=4A1525&border=4A1525&v=20261226-blood" alt="GitHub Streak" />
   </picture>
 </p>
 
@@ -147,7 +149,7 @@ llm-apps/  rag/  deployment/
 <!-- ========================================================= -->
 <!-- FEATURED PROJECTS                                         -->
 <!-- ========================================================= -->
-<h2>🚀 Featured Projects</h2>
+<h2>🗡️ Featured Projects</h2>
 
 <!-- TODO: tambah atau perbarui Featured Projects saat proyek AI/ML sudah siap -->
 
@@ -173,7 +175,7 @@ llm-apps/  rag/  deployment/
 <!-- ========================================================= -->
 <!-- LATEST NOTES                                              -->
 <!-- ========================================================= -->
-<h2>📝 Latest Notes</h2>
+<h2>🕯️ Latest Notes</h2>
 
 </div>
 
@@ -196,7 +198,7 @@ llm-apps/  rag/  deployment/
 <!-- ========================================================= -->
 <!-- CONTRIBUTION SNAKE                                        -->
 <!-- ========================================================= -->
-<h2>🐍 Contribution Snake</h2>
+<h2>🐉 Contribution Snake</h2>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Chaerlyn05/Chaerlyn05/output/github-snake-dark.svg" />
@@ -212,10 +214,10 @@ llm-apps/  rag/  deployment/
 <!-- ========================================================= -->
 <!-- TODO: kontak -->
 
-<sub>Built with curiosity • Learning in public • <a href="https://github.com/Chaerlyn05">Chaerlyn05</a></sub>
+<sub>Forged under the Blood Moon • Learning in public • <a href="https://github.com/Chaerlyn05">Chaerlyn05</a></sub>
 
 <br />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:06b6d4&height=120&section=footer" alt="Footer banner" />
+<img src="assets/footer.svg" width="100%" alt="Footer banner - Blood Moon" />
 
 </div>
