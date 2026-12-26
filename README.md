@@ -73,8 +73,10 @@ llm-apps/  rag/  deployment/
   <img src="https://img.shields.io/badge/C++-6b0f1a?style=flat-square&logo=cplusplus&logoColor=f8ecee&labelColor=0a0608" alt="C++" />
   <img src="https://img.shields.io/badge/Python-6b0f1a?style=flat-square&logo=python&logoColor=f8ecee&labelColor=0a0608" alt="Python" />
   <img src="https://img.shields.io/badge/Rust-6b0f1a?style=flat-square&logo=rust&logoColor=f8ecee&labelColor=0a0608" alt="Rust" />
+  <img src="https://img.shields.io/badge/Dart-6b0f1a?style=flat-square&logo=dart&logoColor=f8ecee&labelColor=0a0608" alt="Dart" />
 </p>
 <p>
+  <img src="https://img.shields.io/badge/Flutter-881337?style=flat-square&logo=flutter&logoColor=f8ecee&labelColor=0a0608" alt="Flutter" />
   <img src="https://img.shields.io/badge/React-881337?style=flat-square&logo=react&logoColor=f8ecee&labelColor=0a0608" alt="React" />
   <img src="https://img.shields.io/badge/Vite-881337?style=flat-square&logo=vite&logoColor=f8ecee&labelColor=0a0608" alt="Vite" />
   <img src="https://img.shields.io/badge/Express-881337?style=flat-square&logo=express&logoColor=f8ecee&labelColor=0a0608" alt="Express" />
@@ -178,6 +180,15 @@ llm-apps/  rag/  deployment/
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
+  <a href="https://github.com/Chaerlyn05/Taski-self-project">
+    <img src="assets/thumb-taski.jpg" height="205" alt="Taski Smart Task &amp; Priority Reminder Flutter app preview" />
+  </a>
+  <br />
+  <strong><a href="https://github.com/Chaerlyn05/Taski-self-project">Taski-self-project</a></strong><br />
+  <sub><em>Taski</em> — aplikasi Flutter task &amp; priority reminder dengan 7 UI style, 11 palet warna, alert audio prioritas, dan akun lokal terisolasi.</sub><br />
+  <code>Flutter</code> <code>Dart</code> <code>Android</code> <code>Windows</code>
+</td>
+<td width="50%" valign="top" align="center">
   <a href="https://github.com/Chaerlyn05/trend-tiktok-unethical">
     <img src="assets/thumb-nocturne-corridor.jpg" height="205" alt="Nocturne Corridor audio-reactive 3D flower tunnel preview" />
   </a>
@@ -186,6 +197,8 @@ llm-apps/  rag/  deployment/
   <sub><em>Nocturne Corridor</em> — visualizer terowongan bunga 3D audio-reactive (<code>1080×1920</code>, <code>120 FPS</code>) dengan shader GLSL ModernGL &amp; live code terminal.</sub><br />
   <code>Python</code> <code>ModernGL</code> <code>GLSL</code> <code>NumPy</code> <code>SciPy</code>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top" align="center">
   <a href="https://github.com/Chaerlyn05/glen-dongo">
     <img src="https://raw.githubusercontent.com/Chaerlyn05/glen-dongo/main/docs/screenshots/main-combo.png" height="205" alt="Glen Dongo screenshot" />
@@ -195,8 +208,6 @@ llm-apps/  rag/  deployment/
   <sub>Desktop companion ala Bongo Cat untuk live streaming Windows dengan DirectShow Virtual Camera native (100% offline).</sub><br />
   <code>Tauri v2</code> <code>Rust</code> <code>TypeScript</code> <code>C++</code>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top" align="center">
   <a href="https://github.com/Chaerlyn05/Live-Tols-Merge-Comant-Monitor">
     <img src="https://raw.githubusercontent.com/Chaerlyn05/Live-Tols-Merge-Comant-Monitor/main/docs/screenshots/overview.png" height="205" alt="Live Chat Monitor screenshot" />
@@ -206,18 +217,18 @@ llm-apps/  rag/  deployment/
   <sub>Overlay desktop ringan (<em>Live Chat Monitor</em>) untuk memantau chat TikTok &amp; YouTube Live di atas game.</sub><br />
   <code>Tauri v2</code> <code>Rust</code> <code>HTML</code> <code>CSS</code> <code>JavaScript</code>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top" align="center">
   <a href="https://github.com/Chaerlyn05/crystal-of-atlan">
-    <img src="assets/thumb-crystal-of-atlan.svg" height="205" alt="Crystal of Atlan - Player Hub & Dashboard" />
+    <img src="assets/thumb-crystal-of-atlan.svg" height="205" alt="Crystal of Atlan - Player Hub &amp; Dashboard" />
   </a>
   <br />
   <strong><a href="https://github.com/Chaerlyn05/crystal-of-atlan">crystal-of-atlan</a></strong><br />
   <sub>Web app <em>Crystal of Atlan - Player Hub &amp; Dashboard</em> dengan backend Express dan penyimpanan JSON (<code>db.json</code>).</sub><br />
   <code>React</code> <code>Vite</code> <code>Express</code> <code>JavaScript</code>
 </td>
-</tr>
-<tr>
-<td colspan="2" align="center" valign="top">
+<td width="50%" valign="top" align="center">
   <a href="https://github.com/Chaerlyn05/trend-tiktok-lyrics">
     <img src="assets/thumb-tiktok-lyrics.svg" height="205" alt="trend-tiktok-lyrics" />
   </a>
